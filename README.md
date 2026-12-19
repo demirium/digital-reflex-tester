@@ -66,6 +66,6 @@ The repository contains the IEEE technical report, project proposal, functional 
 - [Ahmet Acet](https://github.com/AhmetAcet)
 - [Bengü Piri](https://github.com/bengupiri)
 - Muhammed Miraç Alpdoğan
-- Cenk Kaplan
+- [Cenk Kaplan](https://github.com/cenkkaplan)
 
 *EE203 Digital Logic · Academic Hardware Project · 2026*
