@@ -8,6 +8,8 @@ The system uses two NE555 timers, 74HC-series logic, decimal counters, and four 
 
 Developed by **Team REFLEX**, a five-member Computer Engineering team, the project demonstrates how timing circuits, sequential logic, clock gating, BCD counting, and display decoding can be integrated into a working physical system.
 
+Also we created a website to simulate our circuit with Vanilla and JavaScript. And externally python based SSG. https://reflex.tolgademirci.com
+
 ## How It Works
 
 The circuit uses a two-stage activation mechanism:
